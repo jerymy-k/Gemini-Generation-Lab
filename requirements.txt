@@ -1,0 +1,6 @@
+google-genai>=2.0
+python-dotenv
+numpy
+pandas
+matplotlib
+jupyter
